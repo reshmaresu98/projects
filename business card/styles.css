@@ -22,16 +22,17 @@ body{
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
-    border: 2px dotted blueviolet;
+    border-bottom: 10px solid #c8b9f9;
     width: 400px;
     margin: auto;
+    padding: 30px;
+    background-color: #f8d5ff;
 }
 
 .info {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    
-
+    text-align: center;
+    color: rgb(60, 60, 60);
 }
