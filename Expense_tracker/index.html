@@ -12,14 +12,17 @@
                 <div class="card">
                     <h3>Total Income</h3>
                     <p>Rs. 20,000</p>
+                    <span>money received</span>
                 </div>
                 <div class="card">
                     <h3>Total Expenses</h3>
                     <p>Rs. 7,000</p>
+                    <span>money spent</span>
                 </div>
                 <div class="card">
                     <h3>Total Balance</h3>
                     <p>Rs. 13,000</p>
+                    <span>money available</span>
                 </div>
             </section>
 
@@ -28,18 +31,29 @@
                 <h2>Add Transaction</h2>
 
                 <form>
-                    <label for="description">Transaction Name</label>
-                    <input type="text" id="description" placeholder="For example: Salary, Food">
+                    <div class="form-group">
+                        <label for="description">Transaction Name</label>
+                        <input type="text" id="description" placeholder="For example: Salary, Food">
+                    </div>
 
-                    <label for="amount">Amount</label>
-                    <input type="number" id="amount" placeholder="Enter amount">
+                    <div class="form-group">
+                        <label for="amount">Amount</label>
+                        <input type="number" id="amount" placeholder="Enter amount">
+                    </div>
 
-                    <label for="type">Type</label>
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="type">Type</label>
                         <select id="type">
                             <option value="income">Income</option>
                             <option value="expense">Expense</option>
                         </select>
-                    </label>
+                    </div>
+                    
                     <button type="button">Add Transaction</button>
                 </form>
             </section>
