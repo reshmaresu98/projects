@@ -119,9 +119,13 @@ main {
 }
 
 form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+form button {
+    grid-column: 1 / -1;
 }
 
 .form-group {
@@ -197,7 +201,31 @@ li {
 }
 
 @media (max-width: 600px) {
-    .summary {
+    .actions {
         flex-direction: column;
     }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+}
+.transaction-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.transaction-details strong {
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.transaction-details small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.transaction-amount {
+    font-weight: bold;
+    font-size: 14px;
 }
