@@ -45,7 +45,7 @@
 
                     <div class="form-group">
                         <label for="description">Transaction Name</label>
-                        <input type="text" id="description" placeholder="For example: Salary, Food">
+                        <input type="text" id="description" placeholder="e.g. Lunch, Bus fare, Monthly salary">
                     </div>
 
                     <div class="form-group">
@@ -79,12 +79,15 @@
                 </form>
             </section>
 
+            
             <section class="history-section">
                 <h2>Transaction History</h2>
-                <ul>
+
+                <ul id="transaction-list">
                     <li class="income">
                         <div class="transaction-details">
-                            <strong>Salary</strong>
+                            <strong>Monthly Salary</strong>
+                            <small>Category: Salary</small>
                             <small>December 10, 2026</small>
                         </div>
                         <span class="transaction-amount">+ Rs. 20,000</span>
@@ -92,7 +95,8 @@
 
                     <li class="expense">
                         <div class="transaction-details">
-                            <strong>Food</strong>
+                            <strong>Lunch at restaurant</strong>
+                            <small>Category: Food</small>
                             <small>December 9, 2026</small>
                         </div>
                         <span class="transaction-amount">- Rs. 1,500</span>
@@ -101,6 +105,7 @@
                     <li class="expense">
                         <div class="transaction-details">
                             <strong>Mobile Recharge</strong>
+                            <small>Category: Bills</small>
                             <small>December 8, 2026</small>
                         </div>
                         <span class="transaction-amount">- Rs. 500</span>
@@ -108,6 +113,7 @@
                     
                 </ul>
             </section>
+
         </main>
         <script src="script.js"></script>
     </body>
