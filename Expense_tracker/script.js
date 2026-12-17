@@ -14,7 +14,7 @@ categorySelect.addEventListener("change", function() {
 });
 
 const transactionForm = document.getElementById("transaction-form");
-
+const transactionList = document.getElementById("transaction-list");
 transactionForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
@@ -24,6 +24,22 @@ transactionForm.addEventListener("submit", function(event) {
     const category = document.getElementById("category").value;
     const amount = document.getElementById("amount").value;
     const date = document.getElementById("date").value;
+    const newTransaction = document.createElement("li");
+
+    newTransaction.classList.add(type);
+    newTransaction.innerHTML = `
+    <div class="transaction-details">
+        <strong>${description}</strong>
+        <small>Category: ${category}</small>
+        <small>${date}</small>
+    </div>
+
+    <span class="transaction-amount">
+        ${type === "income" ? "+" : "-"} Rs. ${amount}
+    </span>
+`;
+
+    transactionList.appendChild(newTransaction);
 
     console.log(type);
     console.log(description);
@@ -32,3 +48,5 @@ transactionForm.addEventListener("submit", function(event) {
     console.log(date);
 
 });
+
+
